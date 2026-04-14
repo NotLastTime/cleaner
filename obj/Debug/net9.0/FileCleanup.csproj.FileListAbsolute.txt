@@ -1,0 +1,14 @@
+D:\Projects\sharp\FileCleanup\bin\Debug\net9.0\FileCleanup.exe
+D:\Projects\sharp\FileCleanup\bin\Debug\net9.0\FileCleanup.deps.json
+D:\Projects\sharp\FileCleanup\bin\Debug\net9.0\FileCleanup.runtimeconfig.json
+D:\Projects\sharp\FileCleanup\bin\Debug\net9.0\FileCleanup.dll
+D:\Projects\sharp\FileCleanup\bin\Debug\net9.0\FileCleanup.pdb
+D:\Projects\sharp\FileCleanup\obj\Debug\net9.0\FileCleanup.GeneratedMSBuildEditorConfig.editorconfig
+D:\Projects\sharp\FileCleanup\obj\Debug\net9.0\FileCleanup.AssemblyInfoInputs.cache
+D:\Projects\sharp\FileCleanup\obj\Debug\net9.0\FileCleanup.AssemblyInfo.cs
+D:\Projects\sharp\FileCleanup\obj\Debug\net9.0\FileCleanup.csproj.CoreCompileInputs.cache
+D:\Projects\sharp\FileCleanup\obj\Debug\net9.0\FileCleanup.dll
+D:\Projects\sharp\FileCleanup\obj\Debug\net9.0\refint\FileCleanup.dll
+D:\Projects\sharp\FileCleanup\obj\Debug\net9.0\FileCleanup.pdb
+D:\Projects\sharp\FileCleanup\obj\Debug\net9.0\FileCleanup.genruntimeconfig.cache
+D:\Projects\sharp\FileCleanup\obj\Debug\net9.0\ref\FileCleanup.dll

@@ -1,0 +1,377 @@
+2026-02-17 13:13:21: === Запуск сессии ===
+2026-02-17 13:13:21: Режим: DryRun=True, Recursive=False, DaysOld=30
+2026-02-17 13:13:21: [DRY-RUN] Готов к удалению: allure-commandline-2.35.1.jar
+2026-02-17 13:13:21: [DRY-RUN] Готов к удалению: allure-generator-2.35.1.jar
+2026-02-17 13:13:21: [DRY-RUN] Готов к удалению: allure-model-2.29.1.jar
+2026-02-17 13:13:21: [DRY-RUN] Готов к удалению: allure-plugin-api-2.35.1.jar
+2026-02-17 13:13:21: [DRY-RUN] Готов к удалению: allure1-model-1.0.jar
+2026-02-17 13:13:21: [DRY-RUN] Готов к удалению: annotations-15.0.jar
+2026-02-17 13:13:21: [DRY-RUN] Готов к удалению: commons-beanutils-1.11.0.jar
+2026-02-17 13:13:21: [DRY-RUN] Готов к удалению: commons-codec-1.11.jar
+2026-02-17 13:13:21: [DRY-RUN] Готов к удалению: commons-collections-3.2.2.jar
+2026-02-17 13:13:21: [DRY-RUN] Готов к удалению: commons-collections4-4.5.0.jar
+2026-02-17 13:13:21: [DRY-RUN] Готов к удалению: commons-io-2.20.0.jar
+2026-02-17 13:13:21: [DRY-RUN] Готов к удалению: commons-lang3-3.18.0.jar
+2026-02-17 13:13:21: [DRY-RUN] Готов к удалению: commons-logging-1.3.5.jar
+2026-02-17 13:13:21: [DRY-RUN] Готов к удалению: commons-text-1.11.0.jar
+2026-02-17 13:13:21: [DRY-RUN] Готов к удалению: flexmark-0.62.2.jar
+2026-02-17 13:13:21: [DRY-RUN] Готов к удалению: flexmark-ext-tables-0.62.2.jar
+2026-02-17 13:13:21: [DRY-RUN] Готов к удалению: flexmark-util-0.62.2.jar
+2026-02-17 13:13:21: [DRY-RUN] Готов к удалению: flexmark-util-ast-0.62.2.jar
+2026-02-17 13:13:21: [DRY-RUN] Готов к удалению: flexmark-util-builder-0.62.2.jar
+2026-02-17 13:13:21: [DRY-RUN] Готов к удалению: flexmark-util-collection-0.62.2.jar
+2026-02-17 13:13:21: [DRY-RUN] Готов к удалению: flexmark-util-data-0.62.2.jar
+2026-02-17 13:13:21: [DRY-RUN] Готов к удалению: flexmark-util-dependency-0.62.2.jar
+2026-02-17 13:13:21: [DRY-RUN] Готов к удалению: flexmark-util-format-0.62.2.jar
+2026-02-17 13:13:21: [DRY-RUN] Готов к удалению: flexmark-util-html-0.62.2.jar
+2026-02-17 13:13:21: [DRY-RUN] Готов к удалению: flexmark-util-misc-0.62.2.jar
+2026-02-17 13:13:21: [DRY-RUN] Готов к удалению: flexmark-util-options-0.62.2.jar
+2026-02-17 13:13:21: [DRY-RUN] Готов к удалению: flexmark-util-sequence-0.62.2.jar
+2026-02-17 13:13:21: [DRY-RUN] Готов к удалению: flexmark-util-visitor-0.62.2.jar
+2026-02-17 13:13:21: [DRY-RUN] Готов к удалению: freemarker-2.3.34.jar
+2026-02-17 13:13:21: [DRY-RUN] Готов к удалению: httpclient-4.5.14.jar
+2026-02-17 13:13:21: [DRY-RUN] Готов к удалению: httpcore-4.4.16.jar
+2026-02-17 13:13:21: [DRY-RUN] Готов к удалению: jackson-annotations-2.20.jar
+2026-02-17 13:13:21: [DRY-RUN] Готов к удалению: jackson-core-2.20.0.jar
+2026-02-17 13:13:21: [DRY-RUN] Готов к удалению: jackson-databind-2.20.0.jar
+2026-02-17 13:13:21: [DRY-RUN] Готов к удалению: jackson-dataformat-xml-2.20.0.jar
+2026-02-17 13:13:21: [DRY-RUN] Готов к удалению: jackson-dataformat-yaml-2.20.0.jar
+2026-02-17 13:13:21: [DRY-RUN] Готов к удалению: jackson-module-jaxb-annotations-2.20.0.jar
+2026-02-17 13:13:21: [DRY-RUN] Готов к удалению: jakarta.activation-api-1.2.2.jar
+2026-02-17 13:13:21: [DRY-RUN] Готов к удалению: javax.activation-api-1.2.0.jar
+2026-02-17 13:13:21: [DRY-RUN] Готов к удалению: jaxb-api-2.3.1.jar
+2026-02-17 13:13:21: [DRY-RUN] Готов к удалению: jaxb-utils-1.0.jar
+2026-02-17 13:13:21: [DRY-RUN] Готов к удалению: jcommander-1.82.jar
+2026-02-17 13:13:21: [DRY-RUN] Готов к удалению: logback-classic-1.3.15.jar
+2026-02-17 13:13:21: [DRY-RUN] Готов к удалению: logback-core-1.3.15.jar
+2026-02-17 13:13:21: [DRY-RUN] Готов к удалению: opencsv-5.9.jar
+2026-02-17 13:13:21: [DRY-RUN] Готов к удалению: properties-2.0.RC5.jar
+2026-02-17 13:13:21: [DRY-RUN] Готов к удалению: slf4j-api-2.0.17.jar
+2026-02-17 13:13:21: [DRY-RUN] Готов к удалению: snakeyaml-2.4.jar
+2026-02-17 13:13:21: [DRY-RUN] Готов к удалению: stax2-api-4.2.2.jar
+2026-02-17 13:13:21: [DRY-RUN] Готов к удалению: tika-core-2.9.4.jar
+2026-02-17 13:13:21: [DRY-RUN] Готов к удалению: woodstox-core-7.1.1.jar
+2026-02-17 13:13:21: Очистка отменена. Файлов, готовых к удалению: 51
+2026-02-17 13:13:21: === Конец сессии ===
+2026-02-17 13:14:39: === Запуск сессии ===
+2026-02-17 13:14:39: Режим: DryRun=True, Recursive=True, DaysOld=30
+2026-02-17 13:14:39: [DRY-RUN] Готов к удалению: allure-commandline-2.35.1.jar
+2026-02-17 13:14:39: [DRY-RUN] Готов к удалению: allure-generator-2.35.1.jar
+2026-02-17 13:14:39: [DRY-RUN] Готов к удалению: allure-model-2.29.1.jar
+2026-02-17 13:14:39: [DRY-RUN] Готов к удалению: allure-plugin-api-2.35.1.jar
+2026-02-17 13:14:39: [DRY-RUN] Готов к удалению: allure1-model-1.0.jar
+2026-02-17 13:14:39: [DRY-RUN] Готов к удалению: annotations-15.0.jar
+2026-02-17 13:14:39: [DRY-RUN] Готов к удалению: commons-beanutils-1.11.0.jar
+2026-02-17 13:14:39: [DRY-RUN] Готов к удалению: commons-codec-1.11.jar
+2026-02-17 13:14:39: [DRY-RUN] Готов к удалению: commons-collections-3.2.2.jar
+2026-02-17 13:14:39: [DRY-RUN] Готов к удалению: commons-collections4-4.5.0.jar
+2026-02-17 13:14:39: [DRY-RUN] Готов к удалению: commons-io-2.20.0.jar
+2026-02-17 13:14:39: [DRY-RUN] Готов к удалению: commons-lang3-3.18.0.jar
+2026-02-17 13:14:39: [DRY-RUN] Готов к удалению: commons-logging-1.3.5.jar
+2026-02-17 13:14:39: [DRY-RUN] Готов к удалению: commons-text-1.11.0.jar
+2026-02-17 13:14:39: [DRY-RUN] Готов к удалению: flexmark-0.62.2.jar
+2026-02-17 13:14:39: [DRY-RUN] Готов к удалению: flexmark-ext-tables-0.62.2.jar
+2026-02-17 13:14:39: [DRY-RUN] Готов к удалению: flexmark-util-0.62.2.jar
+2026-02-17 13:14:39: [DRY-RUN] Готов к удалению: flexmark-util-ast-0.62.2.jar
+2026-02-17 13:14:39: [DRY-RUN] Готов к удалению: flexmark-util-builder-0.62.2.jar
+2026-02-17 13:14:39: [DRY-RUN] Готов к удалению: flexmark-util-collection-0.62.2.jar
+2026-02-17 13:14:39: [DRY-RUN] Готов к удалению: flexmark-util-data-0.62.2.jar
+2026-02-17 13:14:39: [DRY-RUN] Готов к удалению: flexmark-util-dependency-0.62.2.jar
+2026-02-17 13:14:39: [DRY-RUN] Готов к удалению: flexmark-util-format-0.62.2.jar
+2026-02-17 13:14:39: [DRY-RUN] Готов к удалению: flexmark-util-html-0.62.2.jar
+2026-02-17 13:14:39: [DRY-RUN] Готов к удалению: flexmark-util-misc-0.62.2.jar
+2026-02-17 13:14:39: [DRY-RUN] Готов к удалению: flexmark-util-options-0.62.2.jar
+2026-02-17 13:14:39: [DRY-RUN] Готов к удалению: flexmark-util-sequence-0.62.2.jar
+2026-02-17 13:14:39: [DRY-RUN] Готов к удалению: flexmark-util-visitor-0.62.2.jar
+2026-02-17 13:14:39: [DRY-RUN] Готов к удалению: freemarker-2.3.34.jar
+2026-02-17 13:14:39: [DRY-RUN] Готов к удалению: httpclient-4.5.14.jar
+2026-02-17 13:14:39: [DRY-RUN] Готов к удалению: httpcore-4.4.16.jar
+2026-02-17 13:14:39: [DRY-RUN] Готов к удалению: jackson-annotations-2.20.jar
+2026-02-17 13:14:39: [DRY-RUN] Готов к удалению: jackson-core-2.20.0.jar
+2026-02-17 13:14:39: [DRY-RUN] Готов к удалению: jackson-databind-2.20.0.jar
+2026-02-17 13:14:39: [DRY-RUN] Готов к удалению: jackson-dataformat-xml-2.20.0.jar
+2026-02-17 13:14:39: [DRY-RUN] Готов к удалению: jackson-dataformat-yaml-2.20.0.jar
+2026-02-17 13:14:39: [DRY-RUN] Готов к удалению: jackson-module-jaxb-annotations-2.20.0.jar
+2026-02-17 13:14:39: [DRY-RUN] Готов к удалению: jakarta.activation-api-1.2.2.jar
+2026-02-17 13:14:39: [DRY-RUN] Готов к удалению: javax.activation-api-1.2.0.jar
+2026-02-17 13:14:39: [DRY-RUN] Готов к удалению: jaxb-api-2.3.1.jar
+2026-02-17 13:14:39: [DRY-RUN] Готов к удалению: jaxb-utils-1.0.jar
+2026-02-17 13:14:39: [DRY-RUN] Готов к удалению: jcommander-1.82.jar
+2026-02-17 13:14:39: [DRY-RUN] Готов к удалению: logback-classic-1.3.15.jar
+2026-02-17 13:14:39: [DRY-RUN] Готов к удалению: logback-core-1.3.15.jar
+2026-02-17 13:14:39: [DRY-RUN] Готов к удалению: opencsv-5.9.jar
+2026-02-17 13:14:39: [DRY-RUN] Готов к удалению: properties-2.0.RC5.jar
+2026-02-17 13:14:39: [DRY-RUN] Готов к удалению: slf4j-api-2.0.17.jar
+2026-02-17 13:14:39: [DRY-RUN] Готов к удалению: snakeyaml-2.4.jar
+2026-02-17 13:14:39: [DRY-RUN] Готов к удалению: stax2-api-4.2.2.jar
+2026-02-17 13:14:39: [DRY-RUN] Готов к удалению: tika-core-2.9.4.jar
+2026-02-17 13:14:39: [DRY-RUN] Готов к удалению: woodstox-core-7.1.1.jar
+2026-02-17 13:14:39: [DRY-RUN] Готов к удалению: allure
+2026-02-17 13:14:39: [DRY-RUN] Готов к удалению: allure.bat
+2026-02-17 13:14:39: [DRY-RUN] Готов к удалению: allure-cucumber.yml
+2026-02-17 13:14:39: [DRY-RUN] Готов к удалению: allure-junit.yml
+2026-02-17 13:14:39: [DRY-RUN] Готов к удалению: allure.yml
+2026-02-17 13:14:39: [DRY-RUN] Готов к удалению: allure-commandline-2.35.1.jar
+2026-02-17 13:14:39: [DRY-RUN] Готов к удалению: allure-generator-2.35.1.jar
+2026-02-17 13:14:39: [DRY-RUN] Готов к удалению: allure-model-2.29.1.jar
+2026-02-17 13:14:39: [DRY-RUN] Готов к удалению: allure-plugin-api-2.35.1.jar
+2026-02-17 13:14:39: [DRY-RUN] Готов к удалению: allure1-model-1.0.jar
+2026-02-17 13:14:39: [DRY-RUN] Готов к удалению: annotations-15.0.jar
+2026-02-17 13:14:39: [DRY-RUN] Готов к удалению: commons-beanutils-1.11.0.jar
+2026-02-17 13:14:39: [DRY-RUN] Готов к удалению: commons-codec-1.11.jar
+2026-02-17 13:14:39: [DRY-RUN] Готов к удалению: commons-collections-3.2.2.jar
+2026-02-17 13:14:39: [DRY-RUN] Готов к удалению: commons-collections4-4.5.0.jar
+2026-02-17 13:14:39: [DRY-RUN] Готов к удалению: commons-io-2.20.0.jar
+2026-02-17 13:14:39: [DRY-RUN] Готов к удалению: commons-lang3-3.18.0.jar
+2026-02-17 13:14:39: [DRY-RUN] Готов к удалению: commons-logging-1.3.5.jar
+2026-02-17 13:14:39: [DRY-RUN] Готов к удалению: commons-text-1.11.0.jar
+2026-02-17 13:14:39: [DRY-RUN] Готов к удалению: flexmark-0.62.2.jar
+2026-02-17 13:14:39: [DRY-RUN] Готов к удалению: flexmark-ext-tables-0.62.2.jar
+2026-02-17 13:14:39: [DRY-RUN] Готов к удалению: flexmark-util-0.62.2.jar
+2026-02-17 13:14:39: [DRY-RUN] Готов к удалению: flexmark-util-ast-0.62.2.jar
+2026-02-17 13:14:39: [DRY-RUN] Готов к удалению: flexmark-util-builder-0.62.2.jar
+2026-02-17 13:14:39: [DRY-RUN] Готов к удалению: flexmark-util-collection-0.62.2.jar
+2026-02-17 13:14:39: [DRY-RUN] Готов к удалению: flexmark-util-data-0.62.2.jar
+2026-02-17 13:14:39: [DRY-RUN] Готов к удалению: flexmark-util-dependency-0.62.2.jar
+2026-02-17 13:14:39: [DRY-RUN] Готов к удалению: flexmark-util-format-0.62.2.jar
+2026-02-17 13:14:39: [DRY-RUN] Готов к удалению: flexmark-util-html-0.62.2.jar
+2026-02-17 13:14:39: [DRY-RUN] Готов к удалению: flexmark-util-misc-0.62.2.jar
+2026-02-17 13:14:39: [DRY-RUN] Готов к удалению: flexmark-util-options-0.62.2.jar
+2026-02-17 13:14:39: [DRY-RUN] Готов к удалению: flexmark-util-sequence-0.62.2.jar
+2026-02-17 13:14:39: [DRY-RUN] Готов к удалению: flexmark-util-visitor-0.62.2.jar
+2026-02-17 13:14:39: [DRY-RUN] Готов к удалению: freemarker-2.3.34.jar
+2026-02-17 13:14:39: [DRY-RUN] Готов к удалению: httpclient-4.5.14.jar
+2026-02-17 13:14:39: [DRY-RUN] Готов к удалению: httpcore-4.4.16.jar
+2026-02-17 13:14:39: [DRY-RUN] Готов к удалению: jackson-annotations-2.20.jar
+2026-02-17 13:14:39: [DRY-RUN] Готов к удалению: jackson-core-2.20.0.jar
+2026-02-17 13:14:39: [DRY-RUN] Готов к удалению: jackson-databind-2.20.0.jar
+2026-02-17 13:14:39: [DRY-RUN] Готов к удалению: jackson-dataformat-xml-2.20.0.jar
+2026-02-17 13:14:39: [DRY-RUN] Готов к удалению: jackson-dataformat-yaml-2.20.0.jar
+2026-02-17 13:14:39: [DRY-RUN] Готов к удалению: jackson-module-jaxb-annotations-2.20.0.jar
+2026-02-17 13:14:39: [DRY-RUN] Готов к удалению: jakarta.activation-api-1.2.2.jar
+2026-02-17 13:14:39: [DRY-RUN] Готов к удалению: javax.activation-api-1.2.0.jar
+2026-02-17 13:14:39: [DRY-RUN] Готов к удалению: jaxb-api-2.3.1.jar
+2026-02-17 13:14:39: [DRY-RUN] Готов к удалению: jaxb-utils-1.0.jar
+2026-02-17 13:14:39: [DRY-RUN] Готов к удалению: jcommander-1.82.jar
+2026-02-17 13:14:39: [DRY-RUN] Готов к удалению: logback-classic-1.3.15.jar
+2026-02-17 13:14:39: [DRY-RUN] Готов к удалению: logback-core-1.3.15.jar
+2026-02-17 13:14:39: [DRY-RUN] Готов к удалению: opencsv-5.9.jar
+2026-02-17 13:14:39: [DRY-RUN] Готов к удалению: properties-2.0.RC5.jar
+2026-02-17 13:14:39: [DRY-RUN] Готов к удалению: slf4j-api-2.0.17.jar
+2026-02-17 13:14:39: [DRY-RUN] Готов к удалению: snakeyaml-2.4.jar
+2026-02-17 13:14:39: [DRY-RUN] Готов к удалению: stax2-api-4.2.2.jar
+2026-02-17 13:14:39: [DRY-RUN] Готов к удалению: tika-core-2.9.4.jar
+2026-02-17 13:14:39: [DRY-RUN] Готов к удалению: woodstox-core-7.1.1.jar
+2026-02-17 13:14:39: [DRY-RUN] Готов к удалению: README.txt
+2026-02-17 13:14:39: [DRY-RUN] Готов к удалению: jetty-logging.properties
+2026-02-17 13:14:39: [DRY-RUN] Готов к удалению: logback.xml
+2026-02-17 13:14:39: [DRY-RUN] Готов к удалению: allure-plugin.yml
+2026-02-17 13:14:39: [DRY-RUN] Готов к удалению: behaviors-plugin-2.35.1.jar
+2026-02-17 13:14:39: [DRY-RUN] Готов к удалению: allure-plugin.yml
+2026-02-17 13:14:39: [DRY-RUN] Готов к удалению: custom-logo-plugin-2.35.1.jar
+2026-02-17 13:14:39: [DRY-RUN] Готов к удалению: allure-plugin.yml
+2026-02-17 13:14:39: [DRY-RUN] Готов к удалению: jira-plugin-2.35.1.jar
+2026-02-17 13:14:39: [DRY-RUN] Готов к удалению: allure-plugin.yml
+2026-02-17 13:14:39: [DRY-RUN] Готов к удалению: junit-xml-plugin-2.35.1.jar
+2026-02-17 13:14:39: [DRY-RUN] Готов к удалению: allure-plugin.yml
+2026-02-17 13:14:39: [DRY-RUN] Готов к удалению: packages-plugin-2.35.1.jar
+2026-02-17 13:14:39: [DRY-RUN] Готов к удалению: allure-plugin.yml
+2026-02-17 13:14:39: [DRY-RUN] Готов к удалению: screen-diff-plugin-2.35.1.jar
+2026-02-17 13:14:39: [DRY-RUN] Готов к удалению: allure-plugin.yml
+2026-02-17 13:14:39: [DRY-RUN] Готов к удалению: trx-plugin-2.35.1.jar
+2026-02-17 13:14:39: [DRY-RUN] Готов к удалению: allure-plugin.yml
+2026-02-17 13:14:39: [DRY-RUN] Готов к удалению: xctest-plugin-2.35.1.jar
+2026-02-17 13:14:39: [DRY-RUN] Готов к удалению: allure-plugin.yml
+2026-02-17 13:14:39: [DRY-RUN] Готов к удалению: xray-plugin-2.35.1.jar
+2026-02-17 13:14:39: [DRY-RUN] Готов к удалению: allure-plugin.yml
+2026-02-17 13:14:39: [DRY-RUN] Готов к удалению: xunit-xml-plugin-2.35.1.jar
+2026-02-17 13:14:39: [DRY-RUN] Готов к удалению: index.js
+2026-02-17 13:14:39: [DRY-RUN] Готов к удалению: custom-logo.svg
+2026-02-17 13:14:39: [DRY-RUN] Готов к удалению: styles.css
+2026-02-17 13:14:39: [DRY-RUN] Готов к удалению: allure-jira-commons-2.35.1.jar
+2026-02-17 13:14:39: [DRY-RUN] Готов к удалению: annotations-13.0.jar
+2026-02-17 13:14:39: [DRY-RUN] Готов к удалению: converter-jackson-3.0.0.jar
+2026-02-17 13:14:39: [DRY-RUN] Готов к удалению: jackson-annotations-2.20.jar
+2026-02-17 13:14:39: [DRY-RUN] Готов к удалению: jackson-core-2.20.0.jar
+2026-02-17 13:14:39: [DRY-RUN] Готов к удалению: jackson-databind-2.20.0.jar
+2026-02-17 13:14:39: [DRY-RUN] Готов к удалению: kotlin-stdlib-2.2.0.jar
+2026-02-17 13:14:39: [DRY-RUN] Готов к удалению: okhttp-jvm-5.1.0.jar
+2026-02-17 13:14:39: [DRY-RUN] Готов к удалению: okio-jvm-3.15.0.jar
+2026-02-17 13:14:39: [DRY-RUN] Готов к удалению: retrofit-3.0.0.jar
+2026-02-17 13:14:39: [DRY-RUN] Готов к удалению: index.js
+2026-02-17 13:14:39: [DRY-RUN] Готов к удалению: index.js
+2026-02-17 13:14:39: [DRY-RUN] Готов к удалению: styles.css
+2026-02-17 13:14:39: [DRY-RUN] Готов к удалению: xmlwise-1.2.11.jar
+2026-02-17 13:14:39: [DRY-RUN] Готов к удалению: allure-jira-commons-2.35.1.jar
+2026-02-17 13:14:39: [DRY-RUN] Готов к удалению: annotations-13.0.jar
+2026-02-17 13:14:39: [DRY-RUN] Готов к удалению: converter-jackson-3.0.0.jar
+2026-02-17 13:14:39: [DRY-RUN] Готов к удалению: jackson-annotations-2.20.jar
+2026-02-17 13:14:39: [DRY-RUN] Готов к удалению: jackson-core-2.20.0.jar
+2026-02-17 13:14:39: [DRY-RUN] Готов к удалению: jackson-databind-2.20.0.jar
+2026-02-17 13:14:39: [DRY-RUN] Готов к удалению: kotlin-stdlib-2.2.0.jar
+2026-02-17 13:14:39: [DRY-RUN] Готов к удалению: okhttp-jvm-5.1.0.jar
+2026-02-17 13:14:39: [DRY-RUN] Готов к удалению: okio-jvm-3.15.0.jar
+2026-02-17 13:14:39: [DRY-RUN] Готов к удалению: retrofit-3.0.0.jar
+2026-02-17 13:14:39: Очистка отменена. Файлов, готовых к удалению: 157
+2026-02-17 13:14:39: === Конец сессии ===
+2026-02-17 13:16:04: === Запуск сессии ===
+2026-02-17 13:16:04: Режим: DryRun=False, Recursive=True, DaysOld=1
+2026-02-17 13:16:04: Удалён: allure-commandline-2.35.1.jar
+2026-02-17 13:16:04: Удалён: allure-generator-2.35.1.jar
+2026-02-17 13:16:04: Удалён: allure-model-2.29.1.jar
+2026-02-17 13:16:04: Удалён: allure-plugin-api-2.35.1.jar
+2026-02-17 13:16:04: Удалён: allure1-model-1.0.jar
+2026-02-17 13:16:04: Удалён: annotations-15.0.jar
+2026-02-17 13:16:04: Удалён: commons-beanutils-1.11.0.jar
+2026-02-17 13:16:04: Удалён: commons-codec-1.11.jar
+2026-02-17 13:16:04: Удалён: commons-collections-3.2.2.jar
+2026-02-17 13:16:04: Удалён: commons-collections4-4.5.0.jar
+2026-02-17 13:16:04: Удалён: commons-io-2.20.0.jar
+2026-02-17 13:16:04: Удалён: commons-lang3-3.18.0.jar
+2026-02-17 13:16:04: Удалён: commons-logging-1.3.5.jar
+2026-02-17 13:16:04: Удалён: commons-text-1.11.0.jar
+2026-02-17 13:16:04: Удалён: flexmark-0.62.2.jar
+2026-02-17 13:16:04: Удалён: flexmark-ext-tables-0.62.2.jar
+2026-02-17 13:16:04: Удалён: flexmark-util-0.62.2.jar
+2026-02-17 13:16:04: Удалён: flexmark-util-ast-0.62.2.jar
+2026-02-17 13:16:04: Удалён: flexmark-util-builder-0.62.2.jar
+2026-02-17 13:16:04: Удалён: flexmark-util-collection-0.62.2.jar
+2026-02-17 13:16:04: Удалён: flexmark-util-data-0.62.2.jar
+2026-02-17 13:16:04: Удалён: flexmark-util-dependency-0.62.2.jar
+2026-02-17 13:16:04: Удалён: flexmark-util-format-0.62.2.jar
+2026-02-17 13:16:04: Удалён: flexmark-util-html-0.62.2.jar
+2026-02-17 13:16:04: Удалён: flexmark-util-misc-0.62.2.jar
+2026-02-17 13:16:04: Удалён: flexmark-util-options-0.62.2.jar
+2026-02-17 13:16:04: Удалён: flexmark-util-sequence-0.62.2.jar
+2026-02-17 13:16:04: Удалён: flexmark-util-visitor-0.62.2.jar
+2026-02-17 13:16:04: Удалён: freemarker-2.3.34.jar
+2026-02-17 13:16:04: Удалён: httpclient-4.5.14.jar
+2026-02-17 13:16:04: Удалён: httpcore-4.4.16.jar
+2026-02-17 13:16:04: Удалён: jackson-annotations-2.20.jar
+2026-02-17 13:16:04: Удалён: jackson-core-2.20.0.jar
+2026-02-17 13:16:04: Удалён: jackson-databind-2.20.0.jar
+2026-02-17 13:16:04: Удалён: jackson-dataformat-xml-2.20.0.jar
+2026-02-17 13:16:04: Удалён: jackson-dataformat-yaml-2.20.0.jar
+2026-02-17 13:16:04: Удалён: jackson-module-jaxb-annotations-2.20.0.jar
+2026-02-17 13:16:04: Удалён: jakarta.activation-api-1.2.2.jar
+2026-02-17 13:16:04: Удалён: javax.activation-api-1.2.0.jar
+2026-02-17 13:16:04: Удалён: jaxb-api-2.3.1.jar
+2026-02-17 13:16:04: Удалён: jaxb-utils-1.0.jar
+2026-02-17 13:16:04: Удалён: jcommander-1.82.jar
+2026-02-17 13:16:04: Удалён: logback-classic-1.3.15.jar
+2026-02-17 13:16:04: Удалён: logback-core-1.3.15.jar
+2026-02-17 13:16:04: Удалён: opencsv-5.9.jar
+2026-02-17 13:16:04: Удалён: properties-2.0.RC5.jar
+2026-02-17 13:16:04: Удалён: slf4j-api-2.0.17.jar
+2026-02-17 13:16:04: Удалён: snakeyaml-2.4.jar
+2026-02-17 13:16:04: Удалён: stax2-api-4.2.2.jar
+2026-02-17 13:16:04: Удалён: tika-core-2.9.4.jar
+2026-02-17 13:16:04: Удалён: woodstox-core-7.1.1.jar
+2026-02-17 13:16:04: Удалён: allure
+2026-02-17 13:16:04: Удалён: allure.bat
+2026-02-17 13:16:04: Удалён: allure-cucumber.yml
+2026-02-17 13:16:04: Удалён: allure-junit.yml
+2026-02-17 13:16:04: Удалён: allure.yml
+2026-02-17 13:16:04: Удалён: allure-commandline-2.35.1.jar
+2026-02-17 13:16:04: Удалён: allure-generator-2.35.1.jar
+2026-02-17 13:16:04: Удалён: allure-model-2.29.1.jar
+2026-02-17 13:16:04: Удалён: allure-plugin-api-2.35.1.jar
+2026-02-17 13:16:04: Удалён: allure1-model-1.0.jar
+2026-02-17 13:16:04: Удалён: annotations-15.0.jar
+2026-02-17 13:16:04: Удалён: commons-beanutils-1.11.0.jar
+2026-02-17 13:16:04: Удалён: commons-codec-1.11.jar
+2026-02-17 13:16:04: Удалён: commons-collections-3.2.2.jar
+2026-02-17 13:16:04: Удалён: commons-collections4-4.5.0.jar
+2026-02-17 13:16:04: Удалён: commons-io-2.20.0.jar
+2026-02-17 13:16:04: Удалён: commons-lang3-3.18.0.jar
+2026-02-17 13:16:04: Удалён: commons-logging-1.3.5.jar
+2026-02-17 13:16:04: Удалён: commons-text-1.11.0.jar
+2026-02-17 13:16:04: Удалён: flexmark-0.62.2.jar
+2026-02-17 13:16:04: Удалён: flexmark-ext-tables-0.62.2.jar
+2026-02-17 13:16:04: Удалён: flexmark-util-0.62.2.jar
+2026-02-17 13:16:04: Удалён: flexmark-util-ast-0.62.2.jar
+2026-02-17 13:16:04: Удалён: flexmark-util-builder-0.62.2.jar
+2026-02-17 13:16:04: Удалён: flexmark-util-collection-0.62.2.jar
+2026-02-17 13:16:04: Удалён: flexmark-util-data-0.62.2.jar
+2026-02-17 13:16:04: Удалён: flexmark-util-dependency-0.62.2.jar
+2026-02-17 13:16:04: Удалён: flexmark-util-format-0.62.2.jar
+2026-02-17 13:16:04: Удалён: flexmark-util-html-0.62.2.jar
+2026-02-17 13:16:04: Удалён: flexmark-util-misc-0.62.2.jar
+2026-02-17 13:16:04: Удалён: flexmark-util-options-0.62.2.jar
+2026-02-17 13:16:04: Удалён: flexmark-util-sequence-0.62.2.jar
+2026-02-17 13:16:04: Удалён: flexmark-util-visitor-0.62.2.jar
+2026-02-17 13:16:04: Удалён: freemarker-2.3.34.jar
+2026-02-17 13:16:04: Удалён: httpclient-4.5.14.jar
+2026-02-17 13:16:04: Удалён: httpcore-4.4.16.jar
+2026-02-17 13:16:04: Удалён: jackson-annotations-2.20.jar
+2026-02-17 13:16:04: Удалён: jackson-core-2.20.0.jar
+2026-02-17 13:16:04: Удалён: jackson-databind-2.20.0.jar
+2026-02-17 13:16:04: Удалён: jackson-dataformat-xml-2.20.0.jar
+2026-02-17 13:16:04: Удалён: jackson-dataformat-yaml-2.20.0.jar
+2026-02-17 13:16:04: Удалён: jackson-module-jaxb-annotations-2.20.0.jar
+2026-02-17 13:16:04: Удалён: jakarta.activation-api-1.2.2.jar
+2026-02-17 13:16:04: Удалён: javax.activation-api-1.2.0.jar
+2026-02-17 13:16:04: Удалён: jaxb-api-2.3.1.jar
+2026-02-17 13:16:04: Удалён: jaxb-utils-1.0.jar
+2026-02-17 13:16:04: Удалён: jcommander-1.82.jar
+2026-02-17 13:16:04: Удалён: logback-classic-1.3.15.jar
+2026-02-17 13:16:04: Удалён: logback-core-1.3.15.jar
+2026-02-17 13:16:04: Удалён: opencsv-5.9.jar
+2026-02-17 13:16:04: Удалён: properties-2.0.RC5.jar
+2026-02-17 13:16:04: Удалён: slf4j-api-2.0.17.jar
+2026-02-17 13:16:04: Удалён: snakeyaml-2.4.jar
+2026-02-17 13:16:04: Удалён: stax2-api-4.2.2.jar
+2026-02-17 13:16:04: Удалён: tika-core-2.9.4.jar
+2026-02-17 13:16:04: Удалён: woodstox-core-7.1.1.jar
+2026-02-17 13:16:04: Удалён: README.txt
+2026-02-17 13:16:04: Удалён: jetty-logging.properties
+2026-02-17 13:16:04: Удалён: logback.xml
+2026-02-17 13:16:04: Удалён: allure-plugin.yml
+2026-02-17 13:16:04: Удалён: behaviors-plugin-2.35.1.jar
+2026-02-17 13:16:04: Удалён: allure-plugin.yml
+2026-02-17 13:16:04: Удалён: custom-logo-plugin-2.35.1.jar
+2026-02-17 13:16:04: Удалён: allure-plugin.yml
+2026-02-17 13:16:04: Удалён: jira-plugin-2.35.1.jar
+2026-02-17 13:16:04: Удалён: allure-plugin.yml
+2026-02-17 13:16:04: Удалён: junit-xml-plugin-2.35.1.jar
+2026-02-17 13:16:04: Удалён: allure-plugin.yml
+2026-02-17 13:16:04: Удалён: packages-plugin-2.35.1.jar
+2026-02-17 13:16:04: Удалён: allure-plugin.yml
+2026-02-17 13:16:04: Удалён: screen-diff-plugin-2.35.1.jar
+2026-02-17 13:16:04: Удалён: allure-plugin.yml
+2026-02-17 13:16:04: Удалён: trx-plugin-2.35.1.jar
+2026-02-17 13:16:04: Удалён: allure-plugin.yml
+2026-02-17 13:16:04: Удалён: xctest-plugin-2.35.1.jar
+2026-02-17 13:16:04: Удалён: allure-plugin.yml
+2026-02-17 13:16:04: Удалён: xray-plugin-2.35.1.jar
+2026-02-17 13:16:04: Удалён: allure-plugin.yml
+2026-02-17 13:16:04: Удалён: xunit-xml-plugin-2.35.1.jar
+2026-02-17 13:16:04: Удалён: index.js
+2026-02-17 13:16:04: Удалён: custom-logo.svg
+2026-02-17 13:16:04: Удалён: styles.css
+2026-02-17 13:16:04: Удалён: allure-jira-commons-2.35.1.jar
+2026-02-17 13:16:04: Удалён: annotations-13.0.jar
+2026-02-17 13:16:04: Удалён: converter-jackson-3.0.0.jar
+2026-02-17 13:16:04: Удалён: jackson-annotations-2.20.jar
+2026-02-17 13:16:04: Удалён: jackson-core-2.20.0.jar
+2026-02-17 13:16:04: Удалён: jackson-databind-2.20.0.jar
+2026-02-17 13:16:04: Удалён: kotlin-stdlib-2.2.0.jar
+2026-02-17 13:16:04: Удалён: okhttp-jvm-5.1.0.jar
+2026-02-17 13:16:04: Удалён: okio-jvm-3.15.0.jar
+2026-02-17 13:16:04: Удалён: retrofit-3.0.0.jar
+2026-02-17 13:16:04: Удалён: index.js
+2026-02-17 13:16:04: Удалён: index.js
+2026-02-17 13:16:04: Удалён: styles.css
+2026-02-17 13:16:04: Удалён: xmlwise-1.2.11.jar
+2026-02-17 13:16:04: Удалён: allure-jira-commons-2.35.1.jar
+2026-02-17 13:16:04: Удалён: annotations-13.0.jar
+2026-02-17 13:16:04: Удалён: converter-jackson-3.0.0.jar
+2026-02-17 13:16:04: Удалён: jackson-annotations-2.20.jar
+2026-02-17 13:16:04: Удалён: jackson-core-2.20.0.jar
+2026-02-17 13:16:04: Удалён: jackson-databind-2.20.0.jar
+2026-02-17 13:16:04: Удалён: kotlin-stdlib-2.2.0.jar
+2026-02-17 13:16:04: Удалён: okhttp-jvm-5.1.0.jar
+2026-02-17 13:16:04: Удалён: okio-jvm-3.15.0.jar
+2026-02-17 13:16:04: Удалён: retrofit-3.0.0.jar
+2026-02-17 13:16:04: Очистка завершена. Удалено файлов: 157
+2026-02-17 13:16:04: === Конец сессии ===
